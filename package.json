@@ -1,0 +1,24 @@
+{
+  "name": "react-kafka-ui-dashboard",
+  "version": "1.0.0",
+  "description": "React Kafka UI Dashboard",
+  "main": "src/backend/api.js",
+  "scripts": {
+    "start": "node src/backend/api.js",
+    "test": "node tests/kafka.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "kafkajs": "^2.2.4",
+    "openai": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "socket.io": "^4.7.2",
+    "socket.io-client": "^4.7.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
